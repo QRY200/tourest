@@ -1,0 +1,695 @@
+{
+  "shanghai": {
+    "id": "shanghai",
+    "name": {
+      "en": "Shanghai",
+      "zh": "上海"
+    },
+    "kicker": "Issue 06",
+    "title": "Shanghai · The City <em>Atlas</em>",
+    "sub": "An editorial isometric guide to six landmarks · 上海六景 · 编辑等距图集",
+    "coords": "31.23°N · 121.47°E",
+    "vol": "Vol. 06 / Spring",
+    "basemap": "img/shanghai/base_map.webp",
+    "landmarks": {
+      "people": {
+        "num": "01",
+        "tag": "CIVIC SQUARE",
+        "title": "People's <em>Square</em>",
+        "sub": "人民广场 · 城市的中心",
+        "text": "这里是上海地理与文化的心脏。地铁三线交汇，周围环绕着人民公园、上海博物馆与大剧院。许多人把它当作探索这座城市的起点。",
+        "info": [
+          [
+            "BEST TIME",
+            "Morning"
+          ],
+          [
+            "AREA",
+            "140,000 m²"
+          ],
+          [
+            "METRO",
+            "L1 / L2 / L8"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#市中心",
+          "#博物馆",
+          "#散步"
+        ],
+        "img": "img/shanghai/people.webp",
+        "pos": {
+          "left": 24.7,
+          "top": 54
+        },
+        "short": "人民广场"
+      },
+      "bund": {
+        "num": "02",
+        "tag": "WATERFRONT",
+        "title": "The <em>Bund</em>",
+        "sub": "外滩 · 万国建筑博览群",
+        "text": "黄浦江西岸 1.5 公里的历史建筑群——新古典、装饰艺术、巴洛克风格在此交汇。傍晚六点亮灯时最美，对岸的陆家嘴天际线同时亮起。",
+        "info": [
+          [
+            "BEST TIME",
+            "Sunset"
+          ],
+          [
+            "LENGTH",
+            "1.5 km"
+          ],
+          [
+            "BUILT",
+            "1844–1937"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#夜景",
+          "#建筑",
+          "#江景"
+        ],
+        "img": "img/shanghai/bund.webp",
+        "pos": {
+          "left": 94,
+          "top": 62
+        },
+        "short": "外滩"
+      },
+      "yu": {
+        "num": "03",
+        "tag": "CLASSICAL GARDEN",
+        "title": "Yu <em>Garden</em>",
+        "sub": "豫园 · 明代古典园林",
+        "text": "始建于 1559 年的私家园林，飞檐、假山、九曲桥、玉玲珑石。园外是热闹的豫园老街，可以排队吃南翔小笼包。",
+        "info": [
+          [
+            "BEST TIME",
+            "Morning"
+          ],
+          [
+            "AREA",
+            "20,000 m²"
+          ],
+          [
+            "BUILT",
+            "1559"
+          ],
+          [
+            "TICKET",
+            "¥40"
+          ]
+        ],
+        "tags": [
+          "#古典园林",
+          "#小笼包",
+          "#拍照"
+        ],
+        "img": "img/shanghai/yu.webp",
+        "pos": {
+          "left": 51,
+          "top": 62
+        },
+        "short": "豫园"
+      },
+      "pearl": {
+        "num": "04",
+        "tag": "OBSERVATION TOWER",
+        "title": "Oriental <em>Pearl</em>",
+        "sub": "东方明珠 · 浦东地标",
+        "text": "建于 1994 年，468 米高，11 个大小不一的圆球串联而成。登顶可在透明玻璃廊上俯瞰整座城市，夜晚最为震撼。",
+        "info": [
+          [
+            "HEIGHT",
+            "468 m"
+          ],
+          [
+            "BUILT",
+            "1994"
+          ],
+          [
+            "LEVELS",
+            "11 spheres"
+          ],
+          [
+            "TICKET",
+            "¥199"
+          ]
+        ],
+        "tags": [
+          "#地标",
+          "#观景",
+          "#浦东"
+        ],
+        "img": "img/shanghai/pearl.webp",
+        "pos": {
+          "left": 83.3,
+          "top": 25
+        },
+        "short": "东方明珠"
+      },
+      "nanjing": {
+        "num": "05",
+        "tag": "PEDESTRIAN STREET",
+        "title": "Nanjing <em>Road</em>",
+        "sub": "南京路步行街 · 中华商业第一街",
+        "text": "从外滩一路向西，一公里多的步行街。霓虹招牌、百年百货、有轨观光小火车——是上海最有节庆感的地方。",
+        "info": [
+          [
+            "BEST TIME",
+            "Evening"
+          ],
+          [
+            "LENGTH",
+            "1.2 km"
+          ],
+          [
+            "SHOPS",
+            "600+"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#步行街",
+          "#购物",
+          "#美食"
+        ],
+        "img": "img/shanghai/nanjing.webp",
+        "pos": {
+          "left": 40.4,
+          "top": 48
+        },
+        "short": "南京路"
+      },
+      "cruise": {
+        "num": "06",
+        "tag": "RIVER CRUISE",
+        "title": "Huangpu <em>Cruise</em>",
+        "sub": "黄浦江游船 · 江上看两岸",
+        "text": "从十六铺码头登船，约一小时航程。一边是外滩万国建筑群，一边是陆家嘴的玻璃森林——夜晚最赞。",
+        "info": [
+          [
+            "BEST TIME",
+            "After 7 PM"
+          ],
+          [
+            "DURATION",
+            "60 min"
+          ],
+          [
+            "ROUTE",
+            "Bund ⇌ Pudong"
+          ],
+          [
+            "TICKET",
+            "¥120"
+          ]
+        ],
+        "tags": [
+          "#夜游",
+          "#江景",
+          "#拍照"
+        ],
+        "img": "img/shanghai/cruise.webp",
+        "pos": {
+          "left": 78,
+          "top": 73
+        },
+        "short": "浦江游船"
+      }
+    }
+  },
+  "beijing": {
+    "id": "beijing",
+    "name": {
+      "en": "Beijing",
+      "zh": "北京"
+    },
+    "kicker": "Issue 07",
+    "title": "Beijing · The Imperial <em>Atlas</em>",
+    "sub": "An editorial isometric guide to six landmarks · 北京六景 · 编辑等距图集",
+    "coords": "39.90°N · 116.40°E",
+    "vol": "Vol. 07 / Summer",
+    "basemap": "img/beijing/base_map.webp",
+    "landmarks": {
+      "tiananmen": {
+        "num": "01",
+        "tag": "IMPERIAL SQUARE",
+        "title": "Tian'anmen <em>Square</em>",
+        "sub": "天安门广场 · 国家的中轴",
+        "text": "世界上最大的城市广场之一，44 万平方米。北望天安门城楼与中轴线，南接正阳门。每日清晨升旗仪式，是北京最庄重的开场。",
+        "info": [
+          [
+            "BEST TIME",
+            "Sunrise"
+          ],
+          [
+            "AREA",
+            "440,000 m²"
+          ],
+          [
+            "BUILT",
+            "1651"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#中轴线",
+          "#升旗",
+          "#历史"
+        ],
+        "img": "img/beijing/tiananmen.webp",
+        "pos": {
+          "left": 50.5,
+          "top": 56
+        },
+        "short": "天安门"
+      },
+      "forbidden": {
+        "num": "02",
+        "tag": "PALACE COMPLEX",
+        "title": "The <em>Forbidden</em> City",
+        "sub": "故宫 · 紫禁城",
+        "text": "明清两代的皇家宫殿，72 万平方米的红墙金瓦。九千余间房屋，从午门到神武门一路向北，太和殿前的广场最为震撼。",
+        "info": [
+          [
+            "BEST TIME",
+            "Morning"
+          ],
+          [
+            "AREA",
+            "720,000 m²"
+          ],
+          [
+            "BUILT",
+            "1420"
+          ],
+          [
+            "TICKET",
+            "¥60"
+          ]
+        ],
+        "tags": [
+          "#世界遗产",
+          "#明清",
+          "#红墙"
+        ],
+        "img": "img/beijing/forbidden.webp",
+        "pos": {
+          "left": 50.5,
+          "top": 38
+        },
+        "short": "故宫"
+      },
+      "temple": {
+        "num": "03",
+        "tag": "RITUAL TEMPLE",
+        "title": "Temple of <em>Heaven</em>",
+        "sub": "天坛 · 圜丘祭天",
+        "text": "明永乐年间所建的祭天圣坛。圆形祈年殿三层蓝色琉璃瓦，独立于松柏之中，象征天圆地方的宇宙秩序。",
+        "info": [
+          [
+            "BEST TIME",
+            "Morning"
+          ],
+          [
+            "AREA",
+            "2.7 km²"
+          ],
+          [
+            "BUILT",
+            "1420"
+          ],
+          [
+            "TICKET",
+            "¥34"
+          ]
+        ],
+        "tags": [
+          "#祈年殿",
+          "#祭天",
+          "#古建"
+        ],
+        "img": "img/beijing/temple.webp",
+        "pos": {
+          "left": 85,
+          "top": 70
+        },
+        "short": "天坛"
+      },
+      "summerpalace": {
+        "num": "04",
+        "tag": "ROYAL GARDEN",
+        "title": "Summer <em>Palace</em>",
+        "sub": "颐和园 · 皇家园林",
+        "text": "清代皇家园林，三百公顷的水面与山色。万寿山下昆明湖、十七孔桥、长廊彩绘——慈禧的避暑之地，至今仍是北京最美的水园。",
+        "info": [
+          [
+            "BEST TIME",
+            "Afternoon"
+          ],
+          [
+            "AREA",
+            "2.9 km²"
+          ],
+          [
+            "BUILT",
+            "1750"
+          ],
+          [
+            "TICKET",
+            "¥30"
+          ]
+        ],
+        "tags": [
+          "#皇家园林",
+          "#昆明湖",
+          "#长廊"
+        ],
+        "img": "img/beijing/summerpalace.webp",
+        "pos": {
+          "left": 14,
+          "top": 18
+        },
+        "short": "颐和园"
+      },
+      "hutong": {
+        "num": "05",
+        "tag": "OLD ALLEY",
+        "title": "Nanluoguxiang <em>Hutong</em>",
+        "sub": "南锣鼓巷 · 老胡同",
+        "text": "元代胡同，七百多年的市井烟火。青砖灰瓦、四合院、小酒馆与文创店——是北京白天闲逛、晚上喝酒的去处。",
+        "info": [
+          [
+            "BEST TIME",
+            "Evening"
+          ],
+          [
+            "LENGTH",
+            "786 m"
+          ],
+          [
+            "BUILT",
+            "1267"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#胡同",
+          "#四合院",
+          "#文艺"
+        ],
+        "img": "img/beijing/hutong.webp",
+        "pos": {
+          "left": 32,
+          "top": 30
+        },
+        "short": "南锣鼓巷"
+      },
+      "greatwall": {
+        "num": "06",
+        "tag": "ANCIENT WALL",
+        "title": "The Great <em>Wall</em>",
+        "sub": "长城 · 慕田峪段",
+        "text": "北京近郊的慕田峪长城段。秋色最盛时漫山红黄，远眺燕山，烽火台与城墙在山脊上蜿蜒，是看长城最不拥挤的选择。",
+        "info": [
+          [
+            "BEST TIME",
+            "Autumn"
+          ],
+          [
+            "LENGTH",
+            "5.4 km"
+          ],
+          [
+            "BUILT",
+            "1368–1644"
+          ],
+          [
+            "TICKET",
+            "¥45"
+          ]
+        ],
+        "tags": [
+          "#世界遗产",
+          "#秋叶",
+          "#徒步"
+        ],
+        "img": "img/beijing/greatwall.webp",
+        "pos": {
+          "left": 92,
+          "top": 22
+        },
+        "short": "长城"
+      }
+    }
+  },
+  "hangzhou": {
+    "id": "hangzhou",
+    "name": {
+      "en": "Hangzhou",
+      "zh": "杭州"
+    },
+    "kicker": "Issue 08",
+    "title": "Hangzhou · The Lakeside <em>Atlas</em>",
+    "sub": "An editorial isometric guide to six landmarks · 杭州六景 · 编辑等距图集",
+    "coords": "30.27°N · 120.15°E",
+    "vol": "Vol. 08 / Spring",
+    "basemap": "img/hangzhou/base_map.webp",
+    "landmarks": {
+      "westlake": {
+        "num": "01",
+        "tag": "FAMED LAKE",
+        "title": "West <em>Lake</em>",
+        "sub": "西湖 · 杭州的眼睛",
+        "text": "六平方公里的湖面，三面环山。苏堤春晓、断桥残雪、雷峰夕照——西湖十景写进诗词千年。早上租船，傍晚漫步白堤。",
+        "info": [
+          [
+            "BEST TIME",
+            "Sunrise"
+          ],
+          [
+            "AREA",
+            "6.4 km²"
+          ],
+          [
+            "BUILT",
+            "Han Dyn."
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#世界遗产",
+          "#十景",
+          "#诗意"
+        ],
+        "img": "img/hangzhou/westlake.webp",
+        "pos": {
+          "left": 40,
+          "top": 36
+        },
+        "short": "西湖"
+      },
+      "leifeng": {
+        "num": "02",
+        "tag": "PAGODA",
+        "title": "Leifeng <em>Pagoda</em>",
+        "sub": "雷峰塔 · 夕照名塔",
+        "text": "西湖南岸的八角七层砖塔，建于 977 年。原塔倒于 1924 年，2002 年重建。登顶可俯瞰整面西湖，夕阳时最佳。",
+        "info": [
+          [
+            "BEST TIME",
+            "Sunset"
+          ],
+          [
+            "HEIGHT",
+            "71 m"
+          ],
+          [
+            "BUILT",
+            "977 / 2002"
+          ],
+          [
+            "TICKET",
+            "¥40"
+          ]
+        ],
+        "tags": [
+          "#雷峰夕照",
+          "#观景",
+          "#传说"
+        ],
+        "img": "img/hangzhou/leifeng.webp",
+        "pos": {
+          "left": 38,
+          "top": 60
+        },
+        "short": "雷峰塔"
+      },
+      "lingyin": {
+        "num": "03",
+        "tag": "ZEN MONASTERY",
+        "title": "Lingyin <em>Temple</em>",
+        "sub": "灵隐寺 · 千年禅寺",
+        "text": "始建于东晋 326 年，杭州最古老的佛教禅寺。飞来峰造像、大雄宝殿、济公殿——千年香火，山林深幽。",
+        "info": [
+          [
+            "BEST TIME",
+            "Morning"
+          ],
+          [
+            "AREA",
+            "87,000 m²"
+          ],
+          [
+            "BUILT",
+            "326"
+          ],
+          [
+            "TICKET",
+            "¥30"
+          ]
+        ],
+        "tags": [
+          "#禅意",
+          "#古寺",
+          "#飞来峰"
+        ],
+        "img": "img/hangzhou/lingyin.webp",
+        "pos": {
+          "left": 12,
+          "top": 30
+        },
+        "short": "灵隐寺"
+      },
+      "longjing": {
+        "num": "04",
+        "tag": "TEA VILLAGE",
+        "title": "Longjing <em>Tea</em>",
+        "sub": "龙井村 · 茶香山色",
+        "text": "西湖南面的山间茶村，明前龙井闻名千年。春天采茶时层层梯田泛绿，村口老茶馆煮一壶头采。",
+        "info": [
+          [
+            "BEST TIME",
+            "April"
+          ],
+          [
+            "ALTITUDE",
+            "200 m"
+          ],
+          [
+            "FAMOUS",
+            "Tea"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#明前茶",
+          "#山村",
+          "#春日"
+        ],
+        "img": "img/hangzhou/longjing.webp",
+        "pos": {
+          "left": 15,
+          "top": 76
+        },
+        "short": "龙井村"
+      },
+      "hefang": {
+        "num": "05",
+        "tag": "OLD STREET",
+        "title": "Hefang <em>Street</em>",
+        "sub": "河坊街 · 南宋御街",
+        "text": "南宋皇城旁的古街，青石板路、木雕牌坊、百年老店。胡庆余堂、王星记扇子、杭州小吃一条街——白天逛、夜晚灯笼亮。",
+        "info": [
+          [
+            "BEST TIME",
+            "Evening"
+          ],
+          [
+            "LENGTH",
+            "460 m"
+          ],
+          [
+            "BUILT",
+            "Song Dyn."
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#古街",
+          "#小吃",
+          "#非遗"
+        ],
+        "img": "img/hangzhou/hefang.webp",
+        "pos": {
+          "left": 62,
+          "top": 70
+        },
+        "short": "河坊街"
+      },
+      "qiantang": {
+        "num": "06",
+        "tag": "TIDAL RIVER",
+        "title": "Qiantang <em>River</em>",
+        "sub": "钱塘江 · 江潮东去",
+        "text": "中国最有名的潮汐之河，每年农历八月十八的钱塘大潮天下闻名。江畔的钱江新城天际线则是杭州的现代脸面。",
+        "info": [
+          [
+            "BEST TIME",
+            "Aug 18 (lunar)"
+          ],
+          [
+            "WIDTH",
+            "1.5 km"
+          ],
+          [
+            "TIDE",
+            "9 m"
+          ],
+          [
+            "ENTRY",
+            "Free"
+          ]
+        ],
+        "tags": [
+          "#江潮",
+          "#夜景",
+          "#天际线"
+        ],
+        "img": "img/hangzhou/qiantang.webp",
+        "pos": {
+          "left": 87,
+          "top": 22
+        },
+        "short": "钱塘江"
+      }
+    }
+  }
+}

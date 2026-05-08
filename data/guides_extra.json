@@ -1,0 +1,781 @@
+{
+  "shanghai": {
+    "food": {
+      "label": "上海美食",
+      "intro": "本帮浓油赤酱与海派西点并立 · 从小笼到咖啡都是风味坐标",
+      "dishes": [
+        {
+          "id": "xiaolongbao",
+          "name": "小笼包",
+          "sub": "XIAOLONGBAO · 南翔经典",
+          "desc": "皮薄馅多汤足，一口一个的江南功夫。豫园南翔馒头店是百年招牌，米其林必比登有家道小笼也值得排队。",
+          "tags": [
+            "#本帮",
+            "#汤包",
+            "#必尝"
+          ],
+          "img": "img/shanghai/extra/food_xlb.webp",
+          "restaurants": [
+            {
+              "name": "南翔馒头店（豫园总店）",
+              "area": "黄浦 · 豫园",
+              "note": "百年老字号，蟹粉/鲜肉两绝",
+              "search": "南翔馒头店 豫园"
+            },
+            {
+              "name": "佳家汤包",
+              "area": "黄浦 · 黄河路",
+              "note": "本地人排队清单 TOP3",
+              "search": "佳家汤包 黄河路"
+            },
+            {
+              "name": "富春小笼",
+              "area": "静安 · 愚园路",
+              "note": "老克勒的私藏",
+              "search": "富春小笼 愚园路"
+            }
+          ]
+        },
+        {
+          "id": "shengjian",
+          "name": "生煎馒头",
+          "sub": "SHENGJIAN · 底脆汁爆",
+          "desc": "底煎焦脆、肉馅爆汁的上海晨光味。大壶春代表全发酵清水派，小杨生煎则是半发酵带汁派。",
+          "tags": [
+            "#本帮",
+            "#早餐",
+            "#街头"
+          ],
+          "img": "img/shanghai/extra/food_sj.webp",
+          "restaurants": [
+            {
+              "name": "大壶春（云南南路店）",
+              "area": "黄浦 · 云南南路",
+              "note": "清水派教科书",
+              "search": "大壶春 云南南路"
+            },
+            {
+              "name": "小杨生煎（吴江路店）",
+              "area": "静安 · 吴江路",
+              "note": "汁水派连锁之王",
+              "search": "小杨生煎 吴江路"
+            },
+            {
+              "name": "东泰祥生煎馆",
+              "area": "黄浦 · 南京东路",
+              "note": "非遗手艺，皮薄如纸",
+              "search": "东泰祥 南京东路"
+            }
+          ]
+        },
+        {
+          "id": "benbangcai",
+          "name": "本帮菜",
+          "sub": "SHANGHAINESE · 浓油赤酱",
+          "desc": "红烧肉、油爆虾、四鲜烤麸、响油鳝糊——甜与咸融合得恰到好处的老派盛宴。",
+          "tags": [
+            "#本帮",
+            "#正餐",
+            "#老字号"
+          ],
+          "img": "img/shanghai/extra/food_bb.webp",
+          "restaurants": [
+            {
+              "name": "老吉士酒家",
+              "area": "徐汇 · 天平路",
+              "note": "本帮菜米其林必比登",
+              "search": "老吉士酒家 天平路"
+            },
+            {
+              "name": "福和慧（素食）",
+              "area": "长宁 · 愚园路",
+              "note": "米其林三星素食",
+              "search": "福和慧 愚园路"
+            },
+            {
+              "name": "兰心餐厅",
+              "area": "黄浦 · 进贤路",
+              "note": "弄堂老店，四鲜烤麸必点",
+              "search": "兰心餐厅 进贤路"
+            }
+          ]
+        },
+        {
+          "id": "coffee",
+          "name": "精品咖啡",
+          "sub": "COFFEE · 海派灵魂",
+          "desc": "上海咖啡馆数量全球第一。从老洋房独立店到米其林烘焙师的手冲，味道和空间都是作品。",
+          "tags": [
+            "#咖啡",
+            "#氛围",
+            "#打卡"
+          ],
+          "img": "img/shanghai/extra/food_coffee.webp",
+          "restaurants": [
+            {
+              "name": "% Arabica 上海东平路",
+              "area": "徐汇 · 东平路",
+              "note": "老洋房里的极简日式",
+              "search": "% Arabica 东平路"
+            },
+            {
+              "name": "Manner Coffee（南阳路总店）",
+              "area": "静安 · 南阳路",
+              "note": "海派小店鼻祖",
+              "search": "Manner Coffee 南阳路"
+            },
+            {
+              "name": "O.P.S. Cafe",
+              "area": "黄浦 · 绍兴路",
+              "note": "创意特调之都",
+              "search": "OPS Cafe 绍兴路 上海"
+            }
+          ]
+        }
+      ]
+    },
+    "stay": {
+      "label": "上海住宿",
+      "intro": "老洋房精品酒店与江景奢华并立 · 住哪就是在哪读上海",
+      "options": [
+        {
+          "name": "和平饭店",
+          "sub": "FAIRMONT PEACE HOTEL",
+          "area": "黄浦 · 外滩",
+          "desc": "南京东路与外滩拐角的 Art Deco 传奇。爵士酒吧夜夜笙歌，窗外即黄浦江。",
+          "price": "￥2,800+",
+          "rating": "9.2",
+          "tags": [
+            "#外滩",
+            "#历史建筑",
+            "#奢华"
+          ],
+          "img": "img/shanghai/extra/stay_peace.webp",
+          "search": "和平饭店 上海 外滩"
+        },
+        {
+          "name": "璞麗酒店",
+          "sub": "THE PULI HOTEL",
+          "area": "静安 · 静安寺",
+          "desc": "都市绿洲设计酒店，静安公园对面。禅意庭院与 27 米无边泳池是标志。",
+          "price": "￥2,400+",
+          "rating": "9.4",
+          "tags": [
+            "#设计",
+            "#静安",
+            "#SPA"
+          ],
+          "img": "img/shanghai/extra/stay_puli.webp",
+          "search": "璞丽酒店 上海 静安寺"
+        },
+        {
+          "name": "建业里嘉佩乐",
+          "sub": "CAPELLA · JIANYELI",
+          "area": "徐汇 · 衡复风貌区",
+          "desc": "百年石库门改造的全别墅奢华酒店。法租界里的独院生活。",
+          "price": "￥4,500+",
+          "rating": "9.6",
+          "tags": [
+            "#石库门",
+            "#别墅",
+            "#私密"
+          ],
+          "img": "img/shanghai/extra/stay_capella.webp",
+          "search": "建业里嘉佩乐 上海"
+        },
+        {
+          "name": "上海东方商旅精品酒店",
+          "sub": "LES SUITES ORIENT",
+          "area": "黄浦 · 十六铺",
+          "desc": "性价比极高的外滩景观酒店，江景套房直面陆家嘴。",
+          "price": "￥1,100+",
+          "rating": "8.9",
+          "tags": [
+            "#外滩江景",
+            "#性价比"
+          ],
+          "img": "img/shanghai/extra/stay_orient.webp",
+          "search": "东方商旅精品酒店 上海 十六铺"
+        }
+      ]
+    },
+    "play": {
+      "label": "上海娱乐",
+      "intro": "迪士尼、艺术区、夜经济 · 白天黑夜都能玩尽",
+      "options": [
+        {
+          "name": "上海迪士尼乐园",
+          "sub": "SHANGHAI DISNEYLAND",
+          "area": "浦东 · 川沙",
+          "desc": "全球最大奇幻童话城堡加创极速光轮。工作日入园最划算。",
+          "tags": [
+            "#主题乐园",
+            "#亲子",
+            "#一日游"
+          ],
+          "img": "img/shanghai/extra/play_disney.webp",
+          "search": "上海迪士尼乐园"
+        },
+        {
+          "name": "西岸美术馆大道",
+          "sub": "WEST BUND ART DISTRICT",
+          "area": "徐汇 · 龙腾大道",
+          "desc": "龙美术馆、油罐艺术中心、西岸美术馆——一条江岸藏着半个当代艺术圈。",
+          "tags": [
+            "#艺术",
+            "#拍照",
+            "#文艺"
+          ],
+          "img": "img/shanghai/extra/play_westbund.webp",
+          "search": "西岸美术馆 上海"
+        },
+        {
+          "name": "田子坊",
+          "sub": "TIANZIFANG",
+          "area": "黄浦 · 泰康路",
+          "desc": "老弄堂改造的创意街区，窄巷里是工作室、小酒馆与独立设计店。",
+          "tags": [
+            "#文创",
+            "#夜游",
+            "#市井"
+          ],
+          "img": "img/shanghai/extra/play_tzf.webp",
+          "search": "田子坊 上海"
+        },
+        {
+          "name": "外滩源·罗斯福公馆",
+          "sub": "BUND DINING & LOUNGE",
+          "area": "黄浦 · 外滩",
+          "desc": "外滩 27 号顶楼的夜景酒吧，俯瞰陆家嘴三件套。落日与爵士是经典搭配。",
+          "tags": [
+            "#夜景",
+            "#酒吧",
+            "#浪漫"
+          ],
+          "img": "img/shanghai/extra/play_roosevelt.webp",
+          "search": "罗斯福公馆 外滩 上海"
+        }
+      ]
+    }
+  },
+  "beijing": {
+    "food": {
+      "label": "北京美食",
+      "intro": "宫廷御膳与胡同小吃并行 · 一口烤鸭一碗豆汁",
+      "dishes": [
+        {
+          "id": "kaoya",
+          "name": "北京烤鸭",
+          "sub": "PEKING DUCK · 百年招牌",
+          "desc": "果木明火、片鸭师现场 108 刀。蘸酱卷饼与甜面酱是经典三件套。",
+          "tags": [
+            "#国宴",
+            "#招牌",
+            "#必吃"
+          ],
+          "img": "img/beijing/extra/food_duck.webp",
+          "restaurants": [
+            {
+              "name": "全聚德（前门店）",
+              "area": "东城 · 前门",
+              "note": "百年老字号，挂炉派代表",
+              "search": "全聚德 前门"
+            },
+            {
+              "name": "四季民福（故宫店）",
+              "area": "东城 · 南池子",
+              "note": "性价比之王，排队两小时是常态",
+              "search": "四季民福 故宫店"
+            },
+            {
+              "name": "大董烤鸭（南新仓店）",
+              "area": "东城 · 东四",
+              "note": "酥不腻派代表，精致派首选",
+              "search": "大董烤鸭 南新仓"
+            }
+          ]
+        },
+        {
+          "id": "zhajiang",
+          "name": "老北京炸酱面",
+          "sub": "ZHAJIANG NOODLES",
+          "desc": "黄酱与甜面酱熬肉丁，配八样菜码。吃面讲究声响——哧溜溜才到位。",
+          "tags": [
+            "#面食",
+            "#本地",
+            "#家常"
+          ],
+          "img": "img/beijing/extra/food_zjm.webp",
+          "restaurants": [
+            {
+              "name": "海碗居老北京炸酱面",
+              "area": "海淀 · 四道口",
+              "note": "伙计吆喝上菜的老京味",
+              "search": "海碗居 北京"
+            },
+            {
+              "name": "方砖厂69号炸酱面",
+              "area": "东城 · 南锣鼓巷",
+              "note": "胡同里的排队网红",
+              "search": "方砖厂69号 炸酱面"
+            },
+            {
+              "name": "姚记炒肝（鼓楼店）",
+              "area": "东城 · 鼓楼",
+              "note": "炒肝+炸酱面组合最地道",
+              "search": "姚记炒肝 鼓楼"
+            }
+          ]
+        },
+        {
+          "id": "shuanyangrou",
+          "name": "涮羊肉",
+          "sub": "MONGOLIAN HOT POT",
+          "desc": "铜锅清汤，手切鲜羊肉七上八下。麻酱小料是灵魂。",
+          "tags": [
+            "#火锅",
+            "#冬日",
+            "#经典"
+          ],
+          "img": "img/beijing/extra/food_hotpot.webp",
+          "restaurants": [
+            {
+              "name": "东来顺（王府井总店）",
+              "area": "东城 · 王府井",
+              "note": "百年铜锅涮肉鼻祖",
+              "search": "东来顺 王府井"
+            },
+            {
+              "name": "聚宝源（牛街店）",
+              "area": "西城 · 牛街",
+              "note": "牛街穆斯林街区排队王",
+              "search": "聚宝源 牛街"
+            },
+            {
+              "name": "满恒记",
+              "area": "东城 · 南锣鼓巷",
+              "note": "胡同里的家常涮肉",
+              "search": "满恒记 南锣鼓巷"
+            }
+          ]
+        },
+        {
+          "id": "jianbing",
+          "name": "老北京小吃",
+          "sub": "BEIJING SNACKS",
+          "desc": "卤煮、爆肚、豆汁焦圈、驴打滚、艾窝窝——胡同早市的一桌百味。",
+          "tags": [
+            "#小吃",
+            "#胡同",
+            "#豆汁"
+          ],
+          "img": "img/beijing/extra/food_snacks.webp",
+          "restaurants": [
+            {
+              "name": "护国寺小吃（总店）",
+              "area": "西城 · 护国寺",
+              "note": "一碗豆汁试胆量",
+              "search": "护国寺小吃 总店"
+            },
+            {
+              "name": "爆肚冯（前门店）",
+              "area": "东城 · 前门",
+              "note": "九门小吃第一招牌",
+              "search": "爆肚冯 前门"
+            },
+            {
+              "name": "白魁老号饭庄",
+              "area": "东城 · 交道口",
+              "note": "烧羊肉与白汤杂碎",
+              "search": "白魁老号 交道口"
+            }
+          ]
+        }
+      ]
+    },
+    "stay": {
+      "label": "北京住宿",
+      "intro": "四合院精品与皇城五星并存 · 住进胡同读一页旧北京",
+      "options": [
+        {
+          "name": "瑜舍酒店",
+          "sub": "THE OPPOSITE HOUSE",
+          "area": "朝阳 · 三里屯",
+          "desc": "三里屯核心区的设计酒店，日式美学配极简空间，隈研吾之作。",
+          "price": "￥2,800+",
+          "rating": "9.4",
+          "tags": [
+            "#设计",
+            "#三里屯",
+            "#艺术"
+          ],
+          "img": "img/beijing/extra/stay_oh.webp",
+          "search": "瑜舍酒店 三里屯"
+        },
+        {
+          "name": "北京颐和安缦",
+          "sub": "AMAN SUMMER PALACE",
+          "area": "海淀 · 颐和园",
+          "desc": "紧邻颐和园东宫门的清代四合院群。闭园后可由酒店专属通道入园。",
+          "price": "￥6,000+",
+          "rating": "9.7",
+          "tags": [
+            "#四合院",
+            "#颐和园",
+            "#奢华"
+          ],
+          "img": "img/beijing/extra/stay_aman.webp",
+          "search": "颐和安缦 北京"
+        },
+        {
+          "name": "东景缘酒店",
+          "sub": "THE TEMPLE HOTEL",
+          "area": "东城 · 沙滩",
+          "desc": "明代古刹智珠寺改造的精品酒店。15 间房皆非标户型，充满历史细节。",
+          "price": "￥2,000+",
+          "rating": "9.3",
+          "tags": [
+            "#古建",
+            "#独特",
+            "#文艺"
+          ],
+          "img": "img/beijing/extra/stay_temple.webp",
+          "search": "东景缘 智珠寺"
+        },
+        {
+          "name": "北京王府半岛酒店",
+          "sub": "THE PENINSULA BEIJING",
+          "area": "东城 · 王府井",
+          "desc": "王府井核心区的传奇奢华酒店，步行可达紫禁城。服务标杆之作。",
+          "price": "￥3,200+",
+          "rating": "9.5",
+          "tags": [
+            "#奢华",
+            "#王府井",
+            "#服务"
+          ],
+          "img": "img/beijing/extra/stay_peninsula.webp",
+          "search": "王府半岛酒店 北京"
+        }
+      ]
+    },
+    "play": {
+      "label": "北京娱乐",
+      "intro": "环球影城、798 艺术区、什刹海夜游 · 古都也有现代心跳",
+      "options": [
+        {
+          "name": "北京环球影城",
+          "sub": "UNIVERSAL BEIJING",
+          "area": "通州 · 京哈高速",
+          "desc": "哈利·波特魔法世界、小黄人乐园、变形金刚基地——北方最大主题乐园。",
+          "tags": [
+            "#主题乐园",
+            "#亲子",
+            "#哈利波特"
+          ],
+          "img": "img/beijing/extra/play_universal.webp",
+          "search": "北京环球影城"
+        },
+        {
+          "name": "798 艺术区",
+          "sub": "798 ART ZONE",
+          "area": "朝阳 · 大山子",
+          "desc": "包豪斯厂房改造的当代艺术聚集地。画廊、书店、咖啡馆一条龙。",
+          "tags": [
+            "#艺术",
+            "#文创",
+            "#拍照"
+          ],
+          "img": "img/beijing/extra/play_798.webp",
+          "search": "798 艺术区"
+        },
+        {
+          "name": "什刹海 & 烟袋斜街",
+          "sub": "SHICHAHAI NIGHTLIFE",
+          "area": "西城 · 后海",
+          "desc": "后海酒吧街夜夜笙歌，烟袋斜街是胡同精品店集散地。",
+          "tags": [
+            "#夜游",
+            "#酒吧",
+            "#胡同"
+          ],
+          "img": "img/beijing/extra/play_houhai.webp",
+          "search": "什刹海 后海 酒吧"
+        },
+        {
+          "name": "三里屯太古里",
+          "sub": "TAIKOO LI · SANLITUN",
+          "area": "朝阳 · 三里屯",
+          "desc": "潮牌、设计品牌、餐厅酒吧的夜生活地标。Apple、LV 旗舰同街。",
+          "tags": [
+            "#购物",
+            "#潮流",
+            "#夜景"
+          ],
+          "img": "img/beijing/extra/play_taikooli.webp",
+          "search": "三里屯太古里"
+        }
+      ]
+    }
+  },
+  "hangzhou": {
+    "food": {
+      "label": "杭州美食",
+      "intro": "杭帮菜清淡雅致 · 龙井虾仁 · 西湖醋鱼 · 一菜一味",
+      "dishes": [
+        {
+          "id": "xihuyu",
+          "name": "西湖醋鱼",
+          "sub": "WEST LAKE VINEGAR FISH",
+          "desc": "蒸草鱼浇糖醋汁，酸甜鲜嫩，肉似蟹味。南宋宫廷菜的味蕾遗产。",
+          "tags": [
+            "#杭帮",
+            "#招牌",
+            "#非遗"
+          ],
+          "img": "img/hangzhou/extra/food_fish.webp",
+          "restaurants": [
+            {
+              "name": "楼外楼（孤山总店）",
+              "area": "西湖区 · 孤山",
+              "note": "150 年老字号，西湖边的招牌",
+              "search": "楼外楼 孤山"
+            },
+            {
+              "name": "外婆家（西湖店）",
+              "area": "西湖区 · 湖滨",
+              "note": "平价杭帮菜连锁祖店",
+              "search": "外婆家 西湖店"
+            },
+            {
+              "name": "知味观（湖滨总店）",
+              "area": "上城区 · 仁和路",
+              "note": "本地人的老味道",
+              "search": "知味观 仁和路"
+            }
+          ]
+        },
+        {
+          "id": "longjingxiaren",
+          "name": "龙井虾仁",
+          "sub": "LONGJING SHRIMP",
+          "desc": "明前龙井与河虾仁同炒，清香入味，是杭州春天的味道代表。",
+          "tags": [
+            "#杭帮",
+            "#春季限定",
+            "#雅致"
+          ],
+          "img": "img/hangzhou/extra/food_shrimp.webp",
+          "restaurants": [
+            {
+              "name": "龙井草堂",
+              "area": "西湖区 · 龙井村",
+              "note": "山林间的慢食杭菜",
+              "search": "龙井草堂 龙井村"
+            },
+            {
+              "name": "绿茶餐厅（西湖店）",
+              "area": "西湖区 · 灵隐路",
+              "note": "平价江南菜代表",
+              "search": "绿茶餐厅 灵隐路"
+            },
+            {
+              "name": "新白鹿",
+              "area": "多地分店",
+              "note": "性价比之选，杭州人食堂",
+              "search": "新白鹿 杭州"
+            }
+          ]
+        },
+        {
+          "id": "dongpo",
+          "name": "东坡肉",
+          "sub": "DONGPO PORK",
+          "desc": "苏轼留下的传奇——五花肉慢炖三小时，入口即化，甜咸相宜。",
+          "tags": [
+            "#杭帮",
+            "#名士菜",
+            "#慢炖"
+          ],
+          "img": "img/hangzhou/extra/food_dongpo.webp",
+          "restaurants": [
+            {
+              "name": "楼外楼（孤山总店）",
+              "area": "西湖区 · 孤山",
+              "note": "东坡肉的国字号招牌",
+              "search": "楼外楼 东坡肉"
+            },
+            {
+              "name": "张生记",
+              "area": "多地分店",
+              "note": "本地人最爱杭帮连锁",
+              "search": "张生记 杭州"
+            },
+            {
+              "name": "奎元馆",
+              "area": "上城区 · 解放路",
+              "note": "百年面馆兼做杭州名菜",
+              "search": "奎元馆 解放路"
+            }
+          ]
+        },
+        {
+          "id": "teaculture",
+          "name": "龙井茶宴",
+          "sub": "LONGJING TEA CULTURE",
+          "desc": "喝一杯明前龙井，配茶点与山景。到产区直接向茶农买茶是更地道的体验。",
+          "tags": [
+            "#茶文化",
+            "#山居",
+            "#慢生活"
+          ],
+          "img": "img/hangzhou/extra/food_tea.webp",
+          "restaurants": [
+            {
+              "name": "茶家十二房",
+              "area": "西湖区 · 梅家坞",
+              "note": "茶园边的柴火饭",
+              "search": "茶家十二房 梅家坞"
+            },
+            {
+              "name": "龙井问茶",
+              "area": "西湖区 · 龙井村",
+              "note": "茶农家的正宗明前",
+              "search": "龙井村 问茶"
+            },
+            {
+              "name": "御茶村茶室",
+              "area": "西湖区 · 翁家山",
+              "note": "乾隆十八棵御茶原产地",
+              "search": "翁家山 御茶村"
+            }
+          ]
+        }
+      ]
+    },
+    "stay": {
+      "label": "杭州住宿",
+      "intro": "湖畔园林与山间茶居皆为佳处 · 一床好梦半是湖光",
+      "options": [
+        {
+          "name": "杭州西子湖四季酒店",
+          "sub": "FOUR SEASONS WEST LAKE",
+          "area": "西湖区 · 金沙港",
+          "desc": "西湖北岸独立园林酒店，廊桥流水与曲院风荷相映，园景客房开窗即画。",
+          "price": "￥3,800+",
+          "rating": "9.6",
+          "tags": [
+            "#西湖",
+            "#园林",
+            "#奢华"
+          ],
+          "img": "img/hangzhou/extra/stay_fs.webp",
+          "search": "杭州西子湖四季酒店"
+        },
+        {
+          "name": "法云安缦",
+          "sub": "AMANFAYUN",
+          "area": "西湖区 · 灵隐寺",
+          "desc": "灵隐寺旁的明清古村落。47 间客房散落在茶田竹林之间，禅意极致。",
+          "price": "￥5,500+",
+          "rating": "9.8",
+          "tags": [
+            "#禅意",
+            "#灵隐",
+            "#奢华"
+          ],
+          "img": "img/hangzhou/extra/stay_aman.webp",
+          "search": "法云安缦 杭州"
+        },
+        {
+          "name": "富春山居",
+          "sub": "FUCHUN RESORT",
+          "area": "富阳区 · 富春江",
+          "desc": "富春江畔 18 洞高尔夫度假村，以《富春山居图》为蓝本的中式园林。",
+          "price": "￥2,800+",
+          "rating": "9.4",
+          "tags": [
+            "#山水",
+            "#度假",
+            "#高尔夫"
+          ],
+          "img": "img/hangzhou/extra/stay_fc.webp",
+          "search": "富春山居 杭州"
+        },
+        {
+          "name": "杭州柏悦酒店",
+          "sub": "PARK HYATT HANGZHOU",
+          "area": "上城区 · 钱江新城",
+          "desc": "钱塘江畔的现代奢华酒店，高层客房可同时观江景与城市夜景。",
+          "price": "￥1,800+",
+          "rating": "9.2",
+          "tags": [
+            "#江景",
+            "#现代",
+            "#CBD"
+          ],
+          "img": "img/hangzhou/extra/stay_park.webp",
+          "search": "杭州柏悦酒店"
+        }
+      ]
+    },
+    "play": {
+      "label": "杭州娱乐",
+      "intro": "宋城千年情、乌镇水乡、西湖游船 · 把江南的故事过一遍",
+      "options": [
+        {
+          "name": "宋城 · 千古情",
+          "sub": "SONGCHENG · ETERNAL LOVE",
+          "area": "西湖区 · 宋城",
+          "desc": "《宋城千古情》是中国最成功的大型演艺，讲述杭州千年故事，每晚多场。",
+          "tags": [
+            "#演艺",
+            "#主题园",
+            "#必看"
+          ],
+          "img": "img/hangzhou/extra/play_song.webp",
+          "search": "宋城千古情 杭州"
+        },
+        {
+          "name": "西湖游船",
+          "sub": "WEST LAKE CRUISE",
+          "area": "西湖区 · 西湖",
+          "desc": "三潭印月、小瀛洲、湖心亭——摇橹船或电瓶船上看湖光山色，四季皆景。",
+          "tags": [
+            "#西湖",
+            "#游船",
+            "#经典"
+          ],
+          "img": "img/hangzhou/extra/play_boat.webp",
+          "search": "西湖游船 手划船"
+        },
+        {
+          "name": "乌镇（周边一日游）",
+          "sub": "WUZHEN WATER TOWN",
+          "area": "嘉兴 · 桐乡",
+          "desc": "杭州出发 1.5 小时。枕水人家的江南水乡，东栅日游、西栅夜景。",
+          "tags": [
+            "#水乡",
+            "#古镇",
+            "#夜景"
+          ],
+          "img": "img/hangzhou/extra/play_wz.webp",
+          "search": "乌镇 西栅"
+        },
+        {
+          "name": "湖滨银泰 in77",
+          "sub": "HUBIN IN77",
+          "area": "上城区 · 湖滨",
+          "desc": "西湖边最繁华的商圈。从苹果旗舰到米其林餐厅，购物吃喝一条街搞定。",
+          "tags": [
+            "#购物",
+            "#美食",
+            "#湖滨"
+          ],
+          "img": "img/hangzhou/extra/play_in77.webp",
+          "search": "湖滨银泰 in77"
+        }
+      ]
+    }
+  }
+}
